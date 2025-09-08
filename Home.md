@@ -14,10 +14,6 @@ In simple terms, our goals are:
 ⭐️ Colocalise QTLs  
 ⭐️ Further analysis of QTLs  
 
-## 0. Pre-pilot phase
-
-
-
 **Cell type analysis**
 
 - What known cell types are there in our samples?
