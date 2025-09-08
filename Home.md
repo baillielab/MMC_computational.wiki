@@ -12,6 +12,12 @@ In simple terms, our goals are:
 ⭐️ Colocalise QTLs  
 ⭐️ Further analysis of QTLs  
 
+**Project structure:**
+
+The project is divided into phases:
+- Pre-pilot phase: ethical approval, optimise workflows for tissue collection and sequencing, test and optimize custom data processing pipeline. 
+- Pilot phase: 
+
 **Cell type analysis**
 
 - What known cell types are there in our samples?
