@@ -14,36 +14,29 @@ In simple terms, our goals are:
 ⭐️ Colocalise QTLs  
 ⭐️ Further analysis of QTLs  
 
-For an overview of the whole process, please see the [MMC powerpoint](https://uoe-my.sharepoint.com/:p:/r/personal/kcampb2_ed_ac_uk/Documents/MMC_PPA_notes.pptx?d=w3afaa31d5ccd4efea7dff2bf2b120465&csf=1&web=1&e=jjdB1P). For an overview of what we could do with the very exciting single-cell data, see figure below (the projects I am currently working on are highlighted in red).   
+## 0. Pre-pilot phase
 
-## Initial analysis
 
-Following processing of raw data, single-cell data will be pre-processed, visualised and cellular structure will be identified. For this pipeline, please see [the single cell pipeline](single-cell-pipeline). 
 
-## Cell type analysis
-
-Please see the [cell-type analysis plan](specification_docs/cell_type_plan.md) for what we plan to do. 
+**Cell type analysis**
 
 - What known cell types are there in our samples?
 - What cells are communicating with each other? (receptor-ligand pairs)
 - How does the abundance of cell-types change with environmental perturbations?
 
-## eQTL mapping  
-  
-Please see the [single-cell eQTL mapping strategy](specification_docs/sceQTL_plan.md) on proposed options for single-cell eQTL mapping.  
-For pipeline design, please see the [pipeline specification doc](pipeline_specification.md).  
+**eQTL mapping**
 
-## Future analysis ideas  
+**Future analysis ideas**
   
 Please feel free to add any and all ideas you would like to implement (or see implemented by the team/me)!  
   
 - Variance QTL mapping  
 - Dynamic cell state/continuous cell state or phenotype mapping (perhaps go straight into this?)  
-- Allelic imbalance analysis (see [key literature](specification_docs/key_literature.md))  
+- Allelic imbalance analysis 
 - Something with reads or tails of reads?   
 - Producing a sc-eQTL atlas (similar to cattle gtex)  
 - Which genes have the most variation across a single cell type? (and which SNPs/regions is this associated with) --> varQTLs
-- Single-cell integration with polygenic risk scores? [Paper](https://www.nature.com/articles/s41588-022-01167-z)
+- Single-cell integration with polygenic risk scores?
   
 ![Image](specification_docs/potential_research_avenues.png)
 
