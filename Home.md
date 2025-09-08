@@ -15,11 +15,11 @@ The goals are:
 **Project structure:**
 
 The project is divided into phases:
-- Pre-pilot phase: ethical approval, optimise workflows for tissue collection and sequencing, test and optimize custom data processing pipeline. 
-- Pilot phase: 
+- Pre-pilot phase: ethical approval, optimise workflows for tissue collection and sequencing, test and optimize custom data processing pipeline.  
+- Pilot phase: optimize tissue perturbations, computational readiness with custom pipelines.  
+- Delivery phase: conduct large-scale tissue perturbation experiments and generate comprehensive molQTL dataset.  
 
-
-The team
+The team:  
 **Konrad Rawlik**: MMC computational principle investigator  
 **Silvia Shen**: Post-doc  
 **Kathryn Campbell, Dominique McCormick**: ODAP team (raw data processing and QC)  
