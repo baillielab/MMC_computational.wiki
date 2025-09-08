@@ -54,8 +54,9 @@ Single-cell QTL mapping resources
 - Maria's [review paper: The Power of Single-Cell RNA Sequencing in eQTL Discovery](https://www.mdpi.com/2073-4425/13/3/502). Great starting point, v high level. 
 - Zhang and Zhao's [review paper: eQTL studies: from bulk tissues to single cells](https://www.sciencedirect.com/science/article/pii/S1673852723001133). Has more equations and is more detailed on the QTL mapping bit.
 
-# Acknowledgements
+The team
 **Konrad Rawlik**: MMC computational principle investigator  
+**Silvia Shen**: Post-doc  
 **Kathryn Campbell, Dominique McCormick**: ODAP team (raw data processing and QC)  
 **Wilna Oosthuyzen**: MMC programme manager  
 **Kenneth Baillie**: MMC principle investigator
