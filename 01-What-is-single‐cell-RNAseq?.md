@@ -25,8 +25,17 @@ In the pre-pilot, we used two flowcells for sequencing. These flow cells contain
 
 ## Experimental design choices
 
-- **Number of cells**
-- **Sequencing**
-- **Batch effects**
+We only outline choices that are important in Splitpool combinatorial barcoding. Other scRNAseq methods will have more considerations, in particular concerning batch effects. However, this is less of an issue with combinatorial sequencing, as all samples are sequenced on one plate and mixed throughout the process. 
+
+- **Number of cells:** How many cells are needed? This depends on the goal of the experiment, as well as sample heterogeneity and sub-population frequency. 
+  - _Less cells_: No prior knowledge about the heterogeneity of cell population in tissue, for pilot study. Less complex tissue types. 
+  - _More cells_: More subpopulations within a tissue, known tissues with high complexity. Detecting rare cell types.
+  - _Calculators to help calculate number of cells needed_: [Satija Lab's 'How many cells?'](https://satijalab.org/howmanycells/), [Parse's single cell experiment planner](https://www.parsebiosciences.com/resources/experimental-design/?study-type=pilot&study-target=mouse-kidney-(cells)&sequencer=novaseq-x-25b&cells=10000&samples=3&readscell=25000&lanes=25000000000&previous=true) 
+- **Sequencing**: Here we need to decide on the sequencing method, as well as the sequencing depth (how many reads are we aiming for per cell). 
+  - _Sequencing method_: There is a choice between full-length versus 3' or 5' end sequencing. 
+    - _Full length_: Can detect splice variants, alternative transcripts, genetic alterations and genotypes of receptors. Unique transcript identifiers cannot be used with full-length protocols, so cannot be used with Parse library prep.
+    - _3' or 5' end_: Cheaper but may hamper the ability to detect variants mentioned above. Can be used with Parse library prep. Can be done in a way that is more conducive to paired-end or unpaired transcript alignment. 
+      - Unpaired: The standard way to conduct alignment is to use unpaired data. The cDNA molecule is sequenced from both ends, but one end is the technical portion of the transcript, which consists of the barcode. The transcript alignment (to identify which gene the cDNA molecule came from) is then conducted from one end, while the sequencing data from the other end is used to identify which cell/sample the cDNA molecule came from. 
+      - Paired: With more cycles in the flow cells, we can sequence longer transcripts. In the pre-pilot analysis, we decided to sequence for longer on the technical transcript end (essentially sequencing into and beyond the poly-A tail of the cDNA molecule). This potentially allows for paired-end transcript alignments. 
 
 ## FastQ file processing
