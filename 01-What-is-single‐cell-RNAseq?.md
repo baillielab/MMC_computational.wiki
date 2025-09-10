@@ -17,6 +17,7 @@ In splitcode combinatorial barcoding, cells are fixed and permeabilized so they 
 2) **Pooling and second round of barcoding:** Nuclei are pooled and split across a new set of wells. An adapter with a second well-specific barcode (B2) is ligated to the first barcode.   
 3) **Pooling and third round of barcoding:** Nuclei are pooled and split across a third new set of wells. A third barcode (B3) is ligated to the cDNA.  
 4) **Fourth round of barcoding and sublibrary generation:** Nuclei are pooled and split across a number of sublibraries. Cells are then lysed and a fourth barcode (B4) is added. The barcoded cDNA is prepared for sequencing - fragmentation, end repair of cDNA, adapter ligation, final amplification.  
+  
 In the pre-pilot, we used two flowcells for sequencing. These flow cells contain different cDNA, from the same cells and same samples. As the two flowcells were sequenced differently, we do not combine the data. The pilot uses <method>.   
   
 <img width="600" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/sublib_sequencing_fig.png">
