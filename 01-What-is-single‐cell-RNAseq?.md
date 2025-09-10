@@ -36,6 +36,8 @@ We only outline choices that are important in Splitpool combinatorial barcoding.
     - _Full length_: Can detect splice variants, alternative transcripts, genetic alterations and genotypes of receptors. Unique transcript identifiers cannot be used with full-length protocols, so cannot be used with Parse library prep.
     - _3' or 5' end_: Cheaper but may hamper the ability to detect variants mentioned above. Can be used with Parse library prep. Can be done in a way that is more conducive to paired-end or unpaired transcript alignment. 
       - Unpaired: The standard way to conduct alignment is to use unpaired data. The cDNA molecule is sequenced from both ends, but one end is the technical portion of the transcript, which consists of the barcode. The transcript alignment (to identify which gene the cDNA molecule came from) is then conducted from one end, while the sequencing data from the other end is used to identify which cell/sample the cDNA molecule came from. 
-      - Paired: With more cycles in the flow cells, we can sequence longer transcripts. In the pre-pilot analysis, we decided to sequence for longer on the technical transcript end (essentially sequencing into and beyond the poly-A tail of the cDNA molecule). This potentially allows for paired-end transcript alignments. 
+      - Paired: With more cycles in the flow cells, we can sequence longer transcripts. In the pre-pilot analysis, we decided to sequence for longer on the technical transcript end (essentially sequencing into and beyond the poly-A tail of the cDNA molecule). This potentially allows for paired-end transcript alignments. The benefit of this is that we can potentially identify isophorms.
+
+<insert figure here>
 
 ## FastQ file processing
