@@ -9,7 +9,7 @@ Single-cell RNAseq allow the investigation of gene expression at the resolution 
 
 <img align="left" width="500" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/parse_ligation.png">
 
-In splitcode combinatorial barcoding, cells are fixed and permeabilized so they can act as individual reaction compartments, eliminating the need to capture cells in droplets or microwells. There are three rounds of barcoding in the ligation step, with a fourth round of barcoding in the sublibrary generation step. 
+In Splitcode combinatorial barcoding, cells are fixed and permeabilized so they can act as individual reaction compartments, eliminating the need to capture cells in droplets or microwells. There are three rounds of barcoding in the ligation step, with a fourth round of barcoding in the sublibrary generation step. 
 
 ***
 
