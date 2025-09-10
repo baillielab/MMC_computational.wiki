@@ -5,3 +5,4 @@ Single-cell RNAseq allow the investigation of gene expression at the resolution 
 4) Sequencing - consider sequencing method and depth  
 5) Data analysis - identify cell types, expressed genes, cell states  
   
+## Splitpool combinatorial barcoding
