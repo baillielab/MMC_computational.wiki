@@ -22,7 +22,6 @@ In the pre-pilot, we used two flowcells for sequencing. These flow cells contain
   
 <img width="600" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/sublib_sequencing_fig.png">
 
-
 ## Experimental design choices
 
 We only outline choices that are important in Splitpool combinatorial barcoding. Other scRNAseq methods will have more considerations, in particular concerning batch effects. However, this is less of an issue with combinatorial sequencing, as all samples are sequenced on one plate and mixed throughout the process. 
@@ -32,6 +31,15 @@ We only outline choices that are important in Splitpool combinatorial barcoding.
   - _More cells_: More subpopulations within a tissue, known tissues with high complexity. Detecting rare cell types.
   - _Calculators to help calculate number of cells needed_: [Satija Lab's 'How many cells?'](https://satijalab.org/howmanycells/), [Parse's single cell experiment planner](https://www.parsebiosciences.com/resources/experimental-design/?study-type=pilot&study-target=mouse-kidney-(cells)&sequencer=novaseq-x-25b&cells=10000&samples=3&readscell=25000&lanes=25000000000&previous=true) 
 - **Sequencing**: Here we need to decide on the sequencing method, as well as the sequencing depth (how many reads are we aiming for per cell). 
+
+**Quick note on cell counting**
+
+Cell counting is a involved procedure that was carried out at multiple points during the experimental workflow. Cells were counted at the following stage using a hemacytometer. For more information on the cell counting procedure and the morphology of acceptable nuclei, please refer to the [wet lab SOPs](https://github.com/baillielab/mmc/tree/master/Data_Labs_Tissue_Samples_Sequencing/SOPs). 
+
+| Stage | Reason |
+|-------|--------|
+
+
   - _Sequencing method_: There is a choice between full-length versus 3' or 5' end sequencing. 
     - _Full length_: Can detect splice variants, alternative transcripts, genetic alterations and genotypes of receptors. Unique transcript identifiers cannot be used with full-length protocols, so cannot be used with Parse library prep.
     - _3' or 5' end_: Cheaper but may hamper the ability to detect variants mentioned above. Can be used with Parse library prep. Can be done in a way that is more conducive to paired-end or unpaired transcript alignment. 
