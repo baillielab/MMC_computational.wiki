@@ -6,7 +6,7 @@
 - [Pre-Pilot phase](https://github.com/baillielab/MMC_computational/wiki/04-Pre%E2%80%90pilot-phase)
 - [Pilot phase](https://github.com/baillielab/MMC_computational/wiki/05-Pilot-phase)
 
-# 👾 [Code documentation](https://github.com/baillielab/MMC_computational/wiki/Code-documentation)  
+# 👾 [Code documentation](https://github.com/baillielab/MMC_computational/wiki/%F0%9F%91%BE-Code-documentation)  
 - [Data processing and QC workflow (ARCAS)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
 - [ARCAS: Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
 - [ARCAS: Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
