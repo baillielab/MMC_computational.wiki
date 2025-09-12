@@ -62,16 +62,20 @@ The recommended read structure for sequencing is as follows:
 
 For the read structure used in the MMC pre-pilot and pilot, please see the relevant sections: [03 Pre-pilot phase](https://github.com/baillielab/MMC_computational/wiki/03-Pre%E2%80%90pilot-phase) and [04 Pilot phase](https://github.com/baillielab/MMC_computational/wiki/04-Pilot-phase). 
 
-## FastQ file processing
+## FASTQ file processing
 
-The Parse Split-pipe pipeline is used to process raw data into count matrices (where the raw data has been converted from BCL files to FastQ files prior). It is outlined in the image below. 
+The Parse Split-pipe pipeline is used to process raw data into count matrices (where the raw data has been converted from BCL files to FASTQ files prior). It is outlined in the image below. There are two FASTQ files - R1 and R2.  
+- **FASTQ R1:** Contains the sequences of cDNA reads, which represent the actual RNA transcripts that have been captured during sequencing. These reads are the primary data used for gene expression analysis.
+- **FASTQ R2:** This file includes barcode sequences and poly-N sequences. These are used to map the cDNA back to the original cell and sample. 
 
-**1) Make reference genome: The** first step is to make a reference genome to which the reads can be mapped to in the later STAR aligner. It is made using a FASTA file (text file containing nucleotide sequences of the entire genome), and a GFT (Gene Transfer Format) file (containing information about the structure of genes, the location of exons, introns and coding sequences on the genome).  
-**2) Check QC for input FastQ files:**   
-**3) Correct barcodes:**   
-**4) Align reads to transcripts:**  
-**5) Extract molecule info:**  
-**6) Create digital gene expression matrix**  
+<img width="600" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/splitpipe_workflow.png">
+
+**1) Make reference genome:** The first step is to make a reference genome to which the reads can be mapped to in the later STAR aligner. It is made using a FASTA file (text file containing nucleotide sequences of the entire genome), and a GFT (Gene Transfer Format) file (containing information about the structure of genes, the location of exons, introns and coding sequences on the genome).  
+**2) FASTQ input QC:** Check raw sequencing data is of high quality and free from major issues. Check for ambiguous base pairs, potential QC steps include adapter trimming (remove adapters and primers from the reads) and quality trimming (remove/trim low quality reads/bases).  
+**3) Barcode correction for R2:** Some barcodes may have small sequencing errors. The barcode correction step corrects these errors and maps the barcodes to the most likely 'true' barcode. This is done using an algorithm that compares each barcode in the R2 file against a list of expected barcodes. If the barcode sequence matches an expected barcode, the algorithm will correct it based on the most likely true sequence - the error tolerance is two errors per barcode (edit distance of 2). A second approach is then used to validate the correction - this approach is a frequency-based approach. If a corrected barcode sequence appears more frequently in a dataset, it is more likely to be correct. Only validated barcodes are retained and the data from R1 and filtered R2 is combined into a singe FASTQ file.    
+**4) Align reads to genome:** Determine exact location of each read within the genome, to allow for accurate transcript quantification in next step. Mapping is done using STAR (Spliced Transcript Alignment to Reference) aligner to match each read to its most likely location on the genome. 
+**5) Transcript quantification:**  
+**6) Create Digital Gene Expression matrix (DGE):**  
 
 The ARCAS workflow is slightly different, as we leverage the Kallisto package for much of the workflow. The ARCAS workflow is described in [02 Data processing and QC pipeline](https://github.com/baillielab/MMC_computational/wiki/02-Data-processing-and-QC-pipeline). 
 
