@@ -1,3 +1,5 @@
+# Project background
+
 Welcome to the computational analysis arm of the Molecular Mechanisms Cluster (MMC) at the University of Edinburgh.
 
 **Aims**
