@@ -1,5 +1,4 @@
 <img width="800" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/mmclogo.png">
-🏠 [Home page](https://github.com/baillielab/MMC_computational/wiki)
 
 🧬 Experimental info  
 - [Background on single-cell RNAseq](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
