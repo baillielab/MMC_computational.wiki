@@ -11,4 +11,4 @@
 - [ARCAS: Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
 - [ARCAS: Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
 - [ARCAS: Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
-- ARCAS: FAQs
+- [ARCAS: FAQs](ARCAS: FAQs)
