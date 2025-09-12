@@ -4,7 +4,7 @@ Welcome to the computational analysis portion of the Molecular Mechanisms Cluste
 
 # 🧬 Experimental info  
 - [Project background](https://github.com/baillielab/MMC_computational/wiki#project-background)
-- [Background on single-cell RNAseq](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
+- [Single-cell sequencing workflow](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
 - [Pre-Pilot phase](https://github.com/baillielab/MMC_computational/wiki/04-Pre%E2%80%90pilot-phase)
 - [Pilot phase](https://github.com/baillielab/MMC_computational/wiki/05-Pilot-phase)
 
