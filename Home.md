@@ -9,7 +9,11 @@ Welcome to the computational analysis portion of the Molecular Mechanisms Cluste
 - [Pilot phase](https://github.com/baillielab/MMC_computational/wiki/05-Pilot-phase)
 
 # 👾 [Code documentation](https://github.com/baillielab/MMC_computational/wiki/Code-documentation)  
-- [Data processing and workflow](https://github.com/baillielab/MMC_computational/wiki/03-Data-processing-and-QC-pipeline)
+- Data processing and QC workflow (ARCAS)
+- ARCAS: Getting started
+- ARCAS: Basic troubleshooting
+- ARCAS: Known issues/wishlist
+- ARCAS: FAQs
 
 # Project background
 
