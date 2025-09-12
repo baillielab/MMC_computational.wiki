@@ -33,7 +33,7 @@ The project is divided into phases:
 
 **The team:**  
 
-**Max Pickup, Katie Hildersley, Natasha PalmaLux, Silvia Shen**: Post-doctoral research fellows  
+**Max Pickup, Katie Hildersley, Natasha Palmalux, Silvia Shen**: Post-doctoral research fellows  
 **Kathryn Campbell, Dominique McCormick**: ODAP/HPC team     
 **Wilna Oosthuyzen**: Programme manager  
 **Konrad Rawlik, Kenneth Baillie**: MMC principle investigators
