@@ -1,5 +1,7 @@
 <img width="800" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/mmclogo.png">
 
+Welcome to the computational analysis portion of the Molecular Mechanisms Cluster (MMC) at the University of Edinburgh.
+
 # 🧬 Experimental info  
 - [Project background](https://github.com/baillielab/MMC_computational/wiki#project-background)
 - [Background on single-cell RNAseq](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
@@ -10,8 +12,6 @@
 - [Data processing and workflow](https://github.com/baillielab/MMC_computational/wiki/03-Data-processing-and-QC-pipeline)
 
 # Project background
-
-Welcome to the computational analysis arm of the Molecular Mechanisms Cluster (MMC) at the University of Edinburgh.
 
 **Aims**
 
