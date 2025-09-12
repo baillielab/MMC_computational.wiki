@@ -3,6 +3,7 @@
 2. Getting started
 3. Basic troubleshooting
 4. Known issues/wishlist
+5. FAQs
 
 # 1. Workflow overview
 
@@ -23,3 +24,5 @@ _Insert diagram of workflow_
 # 3. Basic troubleshooting
 
 # 4. Known issues/wishlist
+
+# 5. FAQs
