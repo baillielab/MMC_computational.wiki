@@ -1,3 +1,8 @@
+## Contents
+1. Splitpool combinatorial barcoding
+2. Experimental design choices
+3. FASTQ file processing
+
 Single-cell RNAseq allow the investigation of gene expression at the resolution of individual cells. The standard RNAseq workflow involves the following steps:  
 1) Cell isolation - microfluidic or combinatorial  
 2) RNA extraction - reverse transcribe into cDNA  
