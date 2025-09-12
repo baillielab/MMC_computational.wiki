@@ -29,9 +29,8 @@ The project is divided into phases:
 - Delivery phase: conduct large-scale tissue perturbation experiments and generate comprehensive molQTL dataset.  
 
 **The team:**  
-**Konrad Rawlik**: MMC computational principle investigator  
-**Silvia Shen**: Post-doc
-**Wet lab Post-docs**  
-**Kathryn Campbell, Dominique McCormick**: ODAP team (raw data processing and QC)  
-**Wilna Oosthuyzen**: MMC programme manager  
-**Kenneth Baillie**: MMC principle investigator
+
+**Max Pickup, Katie Hildersley, Natasha PalmaLux, Silvia Shen**: Post-doctoral research fellows  
+**Kathryn Campbell, Dominique McCormick**: ODAP/HPC team     
+**Wilna Oosthuyzen**: Programme manager  
+**Konrad Rawlik, Kenneth Baillie**: MMC principle investigators
