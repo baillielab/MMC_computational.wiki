@@ -2,18 +2,20 @@
 
 Welcome to the computational analysis portion of the Molecular Mechanisms Cluster (MMC) at the University of Edinburgh.
 
-# 🧬 Experimental info  
+# 🏠 [Home page](https://github.com/baillielab/MMC_computational/wiki)
 - [Project background](https://github.com/baillielab/MMC_computational/wiki#project-background)
+
+# 🧬 Experimental info  
 - [Single-cell sequencing workflow](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
 - [Pre-Pilot phase](https://github.com/baillielab/MMC_computational/wiki/04-Pre%E2%80%90pilot-phase)
 - [Pilot phase](https://github.com/baillielab/MMC_computational/wiki/05-Pilot-phase)
 
 # 👾 [Code documentation](https://github.com/baillielab/MMC_computational/wiki/Code-documentation)  
-- Data processing and QC workflow (ARCAS)
-- ARCAS: Getting started
-- ARCAS: Basic troubleshooting
-- ARCAS: Known issues/wishlist
-- ARCAS: FAQs
+- [Data processing and QC workflow (ARCAS)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
+- [ARCAS: Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
+- [ARCAS: Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
+- [ARCAS: Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
+- [ARCAS: FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
 
 # Project background
 
