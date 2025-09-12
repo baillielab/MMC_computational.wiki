@@ -20,7 +20,8 @@ The project is divided into phases:
 
 **The team:**  
 **Konrad Rawlik**: MMC computational principle investigator  
-**Silvia Shen**: Post-doc  
+**Silvia Shen**: Post-doc
+**Wet lab Post-docs**  
 **Kathryn Campbell, Dominique McCormick**: ODAP team (raw data processing and QC)  
 **Wilna Oosthuyzen**: MMC programme manager  
 **Kenneth Baillie**: MMC principle investigator
