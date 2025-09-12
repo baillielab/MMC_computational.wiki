@@ -1,7 +1,10 @@
 ## Contents
-1. [Splitpool combinatorial barcoding](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#splitpool-combinatorial-barcoding)
-2. [Experimental design choices](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#experimental-design-choices)
-3. [FASTQ file processing](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#fastq-file-processing)
+1. [Single-cell workflow](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#single-cell-combinatorial-barcoding)
+2. [Splitpool combinatorial barcoding](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#splitpool-combinatorial-barcoding)
+3. [Experimental design choices](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#experimental-design-choices)
+4. [FASTQ file processing](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#fastq-file-processing)
+
+## Single-cell workflow
 
 Single-cell RNAseq allow the investigation of gene expression at the resolution of individual cells. The standard RNAseq workflow involves the following steps:  
 1) Cell isolation - microfluidic or combinatorial  
