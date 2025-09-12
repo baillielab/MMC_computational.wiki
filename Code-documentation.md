@@ -1,3 +1,5 @@
+👾 Welcome to MMC computational documentation/wiki!  
+
 # Contents
 1. Workflow overview
 2. Getting started
