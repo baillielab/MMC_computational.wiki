@@ -1,6 +1,7 @@
 <img width="800" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/mmclogo.png">
 
 # 🧬 Experimental info  
+- [Project background](https://github.com/baillielab/MMC_computational/wiki#project-background)
 - [Background on single-cell RNAseq](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
 - [Pre-Pilot phase](https://github.com/baillielab/MMC_computational/wiki/04-Pre%E2%80%90pilot-phase)
 - [Pilot phase](https://github.com/baillielab/MMC_computational/wiki/05-Pilot-phase)
