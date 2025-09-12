@@ -66,12 +66,12 @@ For the read structure used in the MMC pre-pilot and pilot, please see the relev
 
 The Parse Split-pipe pipeline is used to process raw data into count matrices (where the raw data has been converted from BCL files to FastQ files prior). It is outlined in the image below. 
 
-**1) Make reference genome: The** first step is to make a reference genome to which the reads can be mapped to in the later STAR aligner. It is made using a FASTA file (text file containing nucleotide sequences of the entire genome), and a GFT (Gene Transfer Format) file (containing information about the structure of genes, the location of exons, introns and coding sequences on the genome). 
-**2) Check QC for input FastQ files:** 
-**3) Correct barcodes:**
-**4) Align reads to transcripts:**
-**5) Extract molecule info:**
-**6) Create digital gene expression matrix**
+**1) Make reference genome: The** first step is to make a reference genome to which the reads can be mapped to in the later STAR aligner. It is made using a FASTA file (text file containing nucleotide sequences of the entire genome), and a GFT (Gene Transfer Format) file (containing information about the structure of genes, the location of exons, introns and coding sequences on the genome).  
+**2) Check QC for input FastQ files:**   
+**3) Correct barcodes:**   
+**4) Align reads to transcripts:**  
+**5) Extract molecule info:**  
+**6) Create digital gene expression matrix**  
 
 The ARCAS workflow is slightly different, as we leverage the Kallisto package for much of the workflow. The ARCAS workflow is described in [02 Data processing and QC pipeline](https://github.com/baillielab/MMC_computational/wiki/02-Data-processing-and-QC-pipeline). 
 
