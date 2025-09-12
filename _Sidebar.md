@@ -9,6 +9,6 @@
 # 👾 [Code documentation](https://github.com/baillielab/MMC_computational/wiki/Code-documentation)  
 - [Data processing and QC workflow (ARCAS)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
 - [ARCAS: Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
-- ARCAS: Basic troubleshooting
+- [ARCAS: Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
 - ARCAS: Known issues/wishlist
 - ARCAS: FAQs
