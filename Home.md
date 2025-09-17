@@ -3,7 +3,7 @@
 Welcome to the computational analysis portion of the Molecular Mechanisms Cluster (MMC) at the University of Edinburgh! Please feel free to browse this wiki, and redirect any suggestions/comments to silvia.shen[at]ed.ac.uk. 
 
 # 🏠 [Home page](https://github.com/baillielab/MMC_computational/wiki)
-- [Project background](https://github.com/baillielab/MMC_computational/wiki#project-background)
+- [Project background](https://github.com/baillielab/MMC_computational/wiki/Project-background)
 
 # 🧬 [Experimental info](https://github.com/baillielab/MMC_computational/wiki/%F0%9F%A7%AC-Experimental-info)  
 - [Single-cell sequencing workflow](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
