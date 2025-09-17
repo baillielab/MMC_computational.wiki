@@ -21,5 +21,5 @@ _Documentation for our codebase, which is located in this directory (need to att
 - [ARCAS: Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
 - [ARCAS: FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
 
-# 👩🏻‍🔧[Contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
+# 🛠️[Contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
 _Thank you for contributing to the MMC wiki! Please check out the recommendations and tips provided in the contributor's guide._
