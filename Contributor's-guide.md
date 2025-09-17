@@ -5,8 +5,8 @@ Thank you for contributing to the MMC wiki!
 2. [Contributor guidelines](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide#contributor-guidelines)
 3. [Tips and resources](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide#tips-and-resources)
 
-## Wiki purpose
+## 1. Wiki purpose
 
-## Contributor guidelines
+## 2. Contributor guidelines
 
-## Tips and resources
+## 3. Tips and resources
