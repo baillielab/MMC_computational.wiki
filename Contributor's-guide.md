@@ -1,7 +1,7 @@
 Thank you for contributing to the MMC wiki! 
 
-## Wiki purpose
+## 1. Wiki purpose
 
-## Contributor guidelines
+## 2. Contributor guidelines
 
-## Tips and resources
+## 3. Tips and resources
