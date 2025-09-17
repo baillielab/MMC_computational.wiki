@@ -12,3 +12,5 @@
 - [ARCAS: Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
 - [ARCAS: Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
 - [ARCAS: FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
+  
+# 🛠️ [Contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
