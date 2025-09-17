@@ -87,7 +87,7 @@ The Parse Split-pipe pipeline is used to process raw data into count matrices (w
   
 4) **Align reads to genome:** Determine exact location of each read within the genome, to allow for accurate transcript quantification in next step. Mapping is done using [STAR (Spliced Transcript Alignment to Reference)](https://academic.oup.com/bioinformatics/article/29/1/15/272537) aligner to match each read to its most likely location on the genome. Output is a sorted BAM file, which contains reads that are grouped by their cellular identities.  
 5) **Transcript quantification:** Reads are de-duplicated and each aligned read is examined to determine whether it corresponds to a specific gene or transcript. Output is a sorted BAM file and a transcript assignment file.   
-6) **Create Digital Gene Expression matrix (DGE):**  
+6) **Create Digital Gene Expression matrix (DGE):** Transcripts are grouped by their cell and gene barcodes and counted. Filtering is applied to produce a filtered and unfiltered DGE/count matrix.   
 
 The ARCAS workflow is slightly different, as we leverage the Kallisto package for much of the workflow. The ARCAS workflow is described in [02 Data processing and QC pipeline](https://github.com/baillielab/MMC_computational/wiki/02-Data-processing-and-QC-pipeline). 
 
