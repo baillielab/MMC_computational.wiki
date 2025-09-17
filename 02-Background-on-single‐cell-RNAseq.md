@@ -77,7 +77,7 @@ The Parse Split-pipe pipeline is used to process raw data into count matrices (w
 - **FASTQ R1:** Contains the sequences of cDNA reads, which represent the actual RNA transcripts that have been captured during sequencing. These reads are the primary data used for gene expression analysis.
 - **FASTQ R2:** This file includes barcode sequences and poly-N sequences. These are used to map the cDNA back to the original cell and sample. 
 
-<img width="600" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/splitpipe_workflow.png">
+<img width="600" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/splitpipe_workflow2.png">
 
 1) **Make reference genome:** The first step is to make a reference genome to which the reads can be mapped to in the later STAR aligner. It is made using a FASTA file (text file containing nucleotide sequences of the entire genome), and a GFT (Gene Transfer Format) file (containing information about the structure of genes, the location of exons, introns and coding sequences on the genome).  
 2) **FASTQ input QC:** Check raw sequencing data is of high quality and free from major issues. Check for ambiguous base pairs, potential QC steps include adapter trimming (remove adapters and primers from the reads) and quality trimming (remove/trim low quality reads/bases).  
