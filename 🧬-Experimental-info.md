@@ -1,5 +1,7 @@
-he 'experimental info' outlines details about our particular MMC experiments. Various project details are outlined under the 'experimental info' tab.  
+_Details about the MMC experiments and key design choices made in both wet lab and computational analysis._ 
+  
 - [Single-cell sequencing workflow](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq) 
+_Introduction to single-cell and combinatorial barcoding. Introduction to split-seq (Parse data processing pipeline)._
    1. [Single-cell basics](https://github.com/baillielab/MMC_computational/wiki/02-Background-on-single%E2%80%90cell-RNAseq#single-cell-basics)
    2. [Splitpool combinatorial barcoding](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#splitpool-combinatorial-barcoding)
    3. [Experimental design choices](https://github.com/baillielab/MMC_computational/wiki/01-Background-on-single%E2%80%90cell-RNAseq#experimental-design-choices)
