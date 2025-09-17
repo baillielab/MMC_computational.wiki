@@ -1,4 +1,4 @@
-👾 Welcome to MMC computational documentation/wiki! Below is a table of contents for our codebase. 
+👾 Documentation of MMC codebase. Guidelines on quick-start and basic troubleshooting.  
 
 # Contents
 - [Data processing and QC workflow (ARCAS)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
