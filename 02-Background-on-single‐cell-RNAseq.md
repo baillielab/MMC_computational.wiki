@@ -90,3 +90,16 @@ The Parse Split-pipe pipeline is used to process raw data into count matrices (w
 
 The ARCAS workflow is slightly different, as we leverage the Kallisto package for much of the workflow. The ARCAS workflow is described in [02 Data processing and QC pipeline](https://github.com/baillielab/MMC_computational/wiki/02-Data-processing-and-QC-pipeline). 
 
+## Resources
+
+- [Harvard Chan Bioinformatics core tutorials](https://hbctraining.github.io/main/#current-topics-in-bioinformatics-series)
+   - [Intro to bulk RNAseq - from reads to count matrix](https://hbctraining.github.io/Intro-to-bulk-RNAseq/schedule/links-to-lessons.html)
+   - [Intro to DGE](https://hbctraining.github.io/Intro-to-DGE/)
+   - [Generation of a count matrix for single-cell RNAseq](https://hbctraining.github.io/Intro-to-scRNAseq/lessons/02_SC_generation_of_count_matrix.html)
+- The Theis lab's [book](https://www.sc-best-practices.org/preamble.html) on single-cell best practices and the accompanying [paper](https://www.nature.com/articles/s41576-023-00586-w) and [tutorial](https://www.embopress.org/doi/full/10.15252/msb.20188746) and [github](https://github.com/theislab/single-cell-tutorial).
+- Aarun Lun's thoughts on single cell analysis on [github](https://ltla.github.io/SingleCellThoughts/)
+- Sanger's Hemberg group resources: [book](https://www.singlecellcourse.org/)
+- [scanpy tutorials](https://scanpy.readthedocs.io/en/latest/index.html)
+- Cuomo's [review paper: Single-cell genomics meets human genetics](https://www.nature.com/articles/s41576-023-00599-5). Great initial overview of main methods and challenges.
+- Maria's [review paper: The Power of Single-Cell RNA Sequencing in eQTL Discovery](https://www.mdpi.com/2073-4425/13/3/502). Great starting point, v high level. 
+- Zhang and Zhao's [review paper: eQTL studies: from bulk tissues to single cells](https://www.sciencedirect.com/science/article/pii/S1673852723001133). Has more equations and is more detailed on the QTL mapping bit.
