@@ -7,6 +7,13 @@ Thank you for contributing to the MMC wiki!
 
 ## 1. Wiki purpose
 
-## 2. Contributor guidelines
+- Transparency: of design choices made (with external/internal collaborators and our future selves).
+- Reproducibility: computational wiki is documentation of our codebase and pipelines. Hope is to allow others to use ARCAS.  
+
+## 2. Contributor guidelines  
+
+Do's:
+
+Don't:
 
 ## 3. Tips and resources
