@@ -89,7 +89,7 @@ The Parse Split-pipe pipeline is used to process raw data into count matrices (w
 5) **Transcript quantification:** Reads are de-duplicated and each aligned read is examined to determine whether it corresponds to a specific gene or transcript. Output is a sorted BAM file and a transcript assignment file.   
 6) **Create Digital Gene Expression matrix (DGE):** Transcripts are grouped by their cell and gene barcodes and counted. Filtering is applied to produce a filtered and unfiltered DGE/count matrix.   
 
-The ARCAS workflow is slightly different, as we leverage the Kallisto package for much of the workflow. The ARCAS workflow is described in [02 Data processing and QC pipeline](https://github.com/baillielab/MMC_computational/wiki/02-Data-processing-and-QC-pipeline). 
+The ARCAS workflow is slightly different, as we leverage the Kallisto package for much of the workflow. The ARCAS workflow is described in the [Data processing and QC workflow](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS)). 
 
 ## Resources
 
