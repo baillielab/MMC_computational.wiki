@@ -13,12 +13,12 @@ _Details about the MMC experiments and key design choices made in both wet lab a
 - [Pilot phase](https://github.com/baillielab/MMC_computational/wiki/05-Pilot-phase)
 
 # 👾 [Code documentation](https://github.com/baillielab/MMC_computational/wiki/%F0%9F%91%BE-Code-documentation)  
-_Documentation for our codebase, which is located in this directory (need to attach directory)_
-- [Data processing and QC workflow (ARCAS)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
-- [ARCAS: Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
-- [ARCAS: Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
-- [ARCAS: Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
-- [ARCAS: FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
+- [Codebase and development workflow](https://github.com/baillielab/MMC_computational/wiki/Codebase-and-workflow)
+- [Data processing and QC (under the hood)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
+- [Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
+- [Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
+- [Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
+- [FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
 
 # 🛠️ [Contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
 _Thank you for contributing to the MMC wiki! Please check out the recommendations and tips provided in the contributor's guide._
