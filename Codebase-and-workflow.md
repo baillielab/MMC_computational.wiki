@@ -12,3 +12,5 @@ The workflow of working reproducibly between developing and testing small analys
 
 Please try to do as much development outside of ODAP to ensure correct version control! For collaborative work, please try to raise pull requests. 
 
+For collaborative work, please check this [KanBan page](https://vine-xenon-e3d.notion.site/25f94db5cc0780fab87de37c53c4d341?v=25f94db5cc07817badd8000c783cc897) and integrate all actions you are working on to avoid work duplication or code conflicts.
+
