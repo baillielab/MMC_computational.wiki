@@ -11,7 +11,7 @@
 - [Data processing and QC (under the hood)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
 - [Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
 - [Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Basic-troubleshooting)
-- [Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
+- [Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/Known-issues-or-wishlist)
 - [FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
 - [Splitpipe Plate1](https://github.com/baillielab/MMC_computational/wiki/Splitpipe-Plate1)
   
