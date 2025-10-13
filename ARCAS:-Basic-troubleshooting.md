@@ -19,5 +19,6 @@ Make sure all the columns in the sample.tsv and run_sheet.tsv are named correctl
 Make sure there's no missing/empty fields in the sample.tsv or run_sheet.tsv. 
 
 **TypeError**
+  
 `TypeError in Snakefile_unpaired: decoding to str: need a bytes-like object, NoneType found`
 One of the ds attributes is unset or contains 'None' internally.  
