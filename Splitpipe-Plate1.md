@@ -21,4 +21,8 @@ Enter the singularity environment
 
 ## 2) Process reads
 
-There are three steps: 1) BCL 2 fastq, 2) processing data from each sub-library individually, 3) combining the processed data into a single dataset.
+There are three steps: 1) BCL 2 fastq, 2) processing data from each sub-library individually, 3) combining the processed data into a single dataset. First, make sample sheet from the samples.tsv that exists. 
+
+`awk 'BEGIN{FS="\t"} NR > 1 {print $1" "$3}' /mnt/odap-beegfs/a008/pilot1/data/samples.tsv >> sample-list.txt`
+
+sbatch runsplitpipe.sh
