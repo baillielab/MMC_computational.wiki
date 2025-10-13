@@ -2,7 +2,7 @@
 
 ## Pre-processing step
 
-Common errors encountered in making the DAG or the runsheet. 
+Common errors encountered in step 00.1: making the run sheet, or step 00.2: making the DAG.   
 
 **ColumnNotFoundError**
 
