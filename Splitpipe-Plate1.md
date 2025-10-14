@@ -36,7 +36,11 @@ Make sure you use the following options:
 - `-c v3`: set chemistry to 'v3', or whichever chemistry you used. 
 - `-k WT_mega`: set kit to 'WT_mega', or whichever Parse kit you used. 
 - `-g ${GENOME_DIRECTORY}`: specify which output directory you used when making your reference genome in Step 1 above. 
-- `--fq1 ${FQ1}`: specify 
+- `--fq1 ${FQ1}`: specify FastQ R1 file
+- `--fq2 ${FQ2}`: specify FastQ R2 file
+- `-o ${OUTDIR}`: specify output directory
+- `--samp_list sample_list.txt`: specify the sample list. This should be a space-delimited file with two columns: the sample name and well. 
+- `nthreads`: optional, specify number of threads
 
 ### Parallelisation in Splitpipe
 
