@@ -9,4 +9,11 @@ The pipeline is run in the following steps:
    b) Generate DAG: A DAG is Snakemake’s internal map of what jobs need to run, in what order, and in parallel where possible. This allows you to double check that the right jobs and files are being used at the right points.
 2) **ARCAS pipeline:** generates count matrices from raw data. Gives you Kallisto outputs (will be explained later) and count matrices in .mtx format.
 3) **QC and filtering:** Perform QC and filtering on the count matrix and convert to Seurat/Anndata.
-4. **Downstream processing:** Further QC, cell type annotation, visualisation, DGE. 
+4) **Downstream processing:** Further QC, cell type annotation, visualisation, DGE. 
+
+***
+
+## ARCAS pipeline
+
+The ARCAS pipeline is the demultiplexing pipeline that takes in raw data (FastQ files) and outputs count matrices. I am currently in the process of expanding this pipeline to include the pre-processing and post-processing steps (Steps 1 and 3 above). If you would like to contribute to ARCAS and are looking for a place to start, have a look at the issues on this github! 
+
