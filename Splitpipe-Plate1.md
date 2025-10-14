@@ -35,3 +35,7 @@ Make sure you use the following options:
 - `-k WT_mega`: set kit to 'WT_mega', or whichever Parse kit you used. 
 - `-g ${GENOME_DIRECTORY}`: specify which output directory you used when making your reference genome in Step 1 above. 
 - `--fq1 ${FQ1}`: specify 
+
+### Parallelisation in Splitpipe
+
+Splitpipe parallelizes via multi-threading. It will automatically detect the number of CPUs requested and default to the number of threads = number of CPUs. However, when you run an array job, you may want to specify the number explicitly to avoid using too many CPUs (or just request less). 
