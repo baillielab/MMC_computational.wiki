@@ -14,5 +14,6 @@
 - [Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/Known-issues-or-wishlist)
 - [FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
 - [Splitpipe Plate1](https://github.com/baillielab/MMC_computational/wiki/Splitpipe-Plate1)
+- [ODAP tips](https://github.com/baillielab/MMC_computational/wiki/ODAP-tips)
   
 # 🛠️ [Contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
