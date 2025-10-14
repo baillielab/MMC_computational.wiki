@@ -17,7 +17,7 @@ Enter the singularity environment
 `--genome_name hg38 \`  
 `--fasta  reference.dna.fa.gz \`  
 `--genes  reference.cdna.gtf.gz \`  
-`--output_dir .`  
+`--output_dir ${GENOME_DIRECTORY}`  
 
 ## 2) Process reads
 
@@ -25,4 +25,13 @@ There are three steps: 1) BCL 2 fastq, 2) processing data from each sub-library 
 
 `awk 'BEGIN{FS="\t"} NR > 1 {print $1" "$3}' /mnt/odap-beegfs/a008/pilot1/data/samples.tsv >> sample-list.txt`
 
-sbatch runsplitpipe.sh
+Then to run splitpipe for one sublib (test that it works), do:
+
+`sbatch 01.2_runsplitpipe.sh`
+
+Make sure you use the following options:
+- `-m all`: set mode to 'all' to tell split-pipe to run all steps required for a single sub-library (as opposed to only parts of the pipeline). 
+- `-c v3`: set chemistry to 'v3', or whichever chemistry you used. 
+- `-k WT_mega`: set kit to 'WT_mega', or whichever Parse kit you used. 
+- `-g ${GENOME_DIRECTORY}`: specify which output directory you used when making your reference genome in Step 1 above. 
+- `--fq1 ${FQ1}`: specify 
