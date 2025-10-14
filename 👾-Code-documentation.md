@@ -2,7 +2,7 @@
 
 # Contents
 - [Codebase and development workflow](https://github.com/baillielab/MMC_computational/wiki/Codebase-and-workflow)
-- [Data processing and QC (under the hood)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow-(ARCAS))
+- [Data processing and QC (under the hood)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow)
 - [Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
 - [Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/Basic-troubleshooting)
 - [Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-Known-issues-wishlist)
