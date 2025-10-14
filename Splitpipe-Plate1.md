@@ -1,5 +1,7 @@
 # Splitpipe on Plate 1
 
+Options for splitpipe are given here: https://support.parsebiosciences.com/hc/en-us/articles/17173670279828-Pipeline-Options-Current-Version. Make sure you have a Parse account to access. 
+
 Enter the singularity environment   
 `singularity run --bind /mnt/odap-beegfs/a008 /mnt/odap-beegfs/software/singularity-images/parse-pipeline-container.sif`
 
