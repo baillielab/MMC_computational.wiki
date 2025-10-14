@@ -1,6 +1,6 @@
 # MMC analysis pipeline outline
 
-<img align="left" width="350" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/general_pipeline.png">
+<img align="left" width="370" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/general_pipeline.png">
 
 The pipeline is run in the following steps:
 
