@@ -26,6 +26,6 @@ One of the ds attributes is unset or contains 'None' internally. Uncomment the r
 
 ## Running ARCAS or splitpipe
 ARCAS and splitpipe are located in containers, which are generally run using slurm batch jobs. Please see my tips below to avoid making the mistakes that I have made. 
-- Don't split singularity exec commands across lines. Make sure the command is:  
+- Don't split singularity exec commands across lines. Make sure the singularity exec command, bound directories and sif file calling is all on one line as below, with no spaces between the bound directories:  
 `singularity exec --bind ${ROOT},${CONT} {CONT_SIF_FILE} \ `  
 `<command, eg snakemake or splitpipe`
