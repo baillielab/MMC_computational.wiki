@@ -23,3 +23,9 @@ Make sure there's no missing/empty fields in the sample.tsv or run_sheet.tsv.
   
 `TypeError in Snakefile_unpaired: decoding to str: need a bytes-like object, NoneType found`  
 One of the ds attributes is unset or contains 'None' internally. Uncomment the relevant commented debugging code in the snakefile to assess which attribute is 'None'. 
+
+## Running ARCAS or splitpipe
+ARCAS and splitpipe are located in containers, which are generally run using slurm batch jobs. Please see my tips below to avoid making the mistakes that I have made. 
+- Don't split singularity exec commands across lines. Make sure the command is:  
+`singularity exec --bind ${ROOT},${CONT} {CONT_SIF_FILE} \ `  
+`<command, eg snakemake or splitpipe`
