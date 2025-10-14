@@ -20,6 +20,7 @@ _Details about the MMC experiments and key design choices made in both wet lab a
 - [Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/Known-issues-or-wishlist)
 - [FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
 - [Splitpipe Plate1](https://github.com/baillielab/MMC_computational/wiki/Splitpipe-Plate1)
+- [ODAP tips](https://github.com/baillielab/MMC_computational/wiki/ODAP-tips)
 
 # 🛠️ [Contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
 _Thank you for contributing to the MMC wiki! Please check out the recommendations and tips provided in the contributor's guide._
