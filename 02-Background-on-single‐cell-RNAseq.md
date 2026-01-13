@@ -71,6 +71,10 @@ The recommended read structure for sequencing is as follows:
 
 For the read structure used in the MMC pre-pilot and pilot, please see the relevant sections: [03 Pre-pilot phase](https://github.com/baillielab/MMC_computational/wiki/03-Pre%E2%80%90pilot-phase) and [04 Pilot phase](https://github.com/baillielab/MMC_computational/wiki/04-Pilot-phase). 
 
+In FastQC outputs, this is what the R2 structure should look like:
+
+<img width="700" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/BCs_FASTQ.png">
+
 ## FASTQ file processing
 
 The Parse Split-pipe pipeline is used to process raw data into count matrices (where the raw data has been converted from BCL files to FASTQ files prior). It is outlined in the image below. There are two FASTQ files - R1 and R2.  
