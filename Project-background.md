@@ -9,14 +9,7 @@ Our aims are as follows (taken from the [FGx website](https://www.ukfunctionalge
 The goals are:  
 ⭐️ Identify QTLs  
 ⭐️ Create open source database of QTLs  
-⭐️ Colocalise QTLs  
-
-**Project structure:**
-
-The project is divided into phases:
-- Pre-pilot phase: ethical approval, optimise workflows for tissue collection and sequencing, test and optimize custom data processing pipeline.  
-- Pilot phase: optimize tissue perturbations, computational readiness with custom pipelines.  
-- Delivery phase: conduct large-scale tissue perturbation experiments and generate comprehensive molQTL dataset.  
+⭐️ Colocalise QTLs   
 
 **The team:**  
 
@@ -25,4 +18,21 @@ The project is divided into phases:
 **Wilna Oosthuyzen**: Programme manager  
 **Konrad Rawlik, Kenneth Baillie**: MMC principle investigators
 
-(Need to add collaborators)
+# Computational plans:
+
+**Main priority**
+
+1. Standard single cell pipeline using Parse bioinformatics tooling (FastQ -> count matrices -> H5AD + html reports) 
+
+**FastQ/BCL level**
+
+2. Custom single cell pipeline (ARCAS) (Kallisto-based mapping)
+3. Non-standard quantification: isoform quantification, poly-A site calling
+4. Sample multiplexing assessment
+5. Cell number and read depth evaluation
+
+**Count matrix level**
+
+6. Cell typing
+7. Sample integration
+8. Differential gene expression across perturbations
