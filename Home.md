@@ -21,5 +21,5 @@ _Code documentation for users and contributors (developers)._
 - [Splitpipe Plate1](https://github.com/baillielab/MMC_computational/wiki/Splitpipe-Plate1)
 - [ODAP tips](https://github.com/baillielab/MMC_computational/wiki/ODAP-tips)
 
-# 🛠️ [Contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
+# 🛠️ [Wiki contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
 _Thank you for contributing to the MMC wiki! Please check out the recommendations and tips provided in the contributor's guide._
