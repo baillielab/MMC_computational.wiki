@@ -1,7 +1,5 @@
 <img width="800" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/mmclogo.png">
 
-Welcome to the computational analysis portion of the Molecular Mechanisms Cluster (MMC) at the University of Edinburgh! The 'experimental info' outlines details about the MMC experiments. The 'computational info' section serves the purpose of code documentation.
-
 # 🏠 [Home page](https://github.com/baillielab/MMC_computational/wiki)  
 _High-level MMC project details - our general aims and who is involved._ 
 - [Project background](https://github.com/baillielab/MMC_computational/wiki/Project-background)
