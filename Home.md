@@ -1,7 +1,7 @@
 <img width="800" src="https://github.com/baillielab/MMC_computational/blob/main/specification_docs/mmclogo.png">
 
 # 🏠 [Home page](https://github.com/baillielab/MMC_computational/wiki)  
-_High-level MMC project details - our general aims and who is involved._ 
+_High-level MMC project details._ 
 - [Project background](https://github.com/baillielab/MMC_computational/wiki/Project-background)
 
 # 🧬 [Experimental info](https://github.com/baillielab/MMC_computational/wiki/%F0%9F%A7%AC-Experimental-info)  
@@ -12,13 +12,6 @@ _Details about the MMC experiments and key design choices made in both wet lab a
 
 # 👾 [Code documentation](https://github.com/baillielab/MMC_computational/wiki/%F0%9F%91%BE-Code-documentation)  
 _Code documentation for users and contributors (developers)._
-- [Codebase and development workflow](https://github.com/baillielab/MMC_computational/wiki/Codebase-and-workflow)
-- [Data processing and QC (under the hood)](https://github.com/baillielab/MMC_computational/wiki/Data-processing-and-QC-workflow)
-- [Getting started](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-getting-started)
-- [Basic troubleshooting](https://github.com/baillielab/MMC_computational/wiki/Basic-troubleshooting)
-- [Known issues/wishlist](https://github.com/baillielab/MMC_computational/wiki/Known-issues-or-wishlist)
-- [FAQs](https://github.com/baillielab/MMC_computational/wiki/ARCAS:-FAQs)
-- [Splitpipe Plate1](https://github.com/baillielab/MMC_computational/wiki/Splitpipe-Plate1)
 - [ODAP tips](https://github.com/baillielab/MMC_computational/wiki/ODAP-tips)
 
 # 🛠️ [Wiki contributor's guide](https://github.com/baillielab/MMC_computational/wiki/Contributor's-guide)  
